@@ -19,9 +19,30 @@ header h1 {
     font-size: 3.5rem;
     text-shadow: var(--glow);
     letter-spacing: 2px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
 }
 
 header h1::before {
     content: "> ";
     color: var(--main);
+}
+
+.ender-pearl {
+    width: 38px;
+    height: 38px;
+    display: inline-block;
+    vertical-align: middle;
+    animation: rotateEnderPearl 4s linear infinite;
+}
+
+@keyframes rotateEnderPearl {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
 }
