@@ -5,105 +5,85 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ashutosh Pola | Portfolio</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <div class="container">
-        <header class="hero">
-            <h1 class="name">Ashutosh Pola</h1>
-            <p class="tagline">Student • Electronics • Programming • Robotics</p>
+    <main class="wrapper">
+        <header>
+            <h1>Ashutosh Pola</h1>
+            <p class="subtitle">High School Student • Electronics • Programming • Robotics</p>
         </header>
 
-        <section class="card">
+        <hr>
+
+        <section>
             <h2>About Me</h2>
             <p>
-                Hi! I'm Ashutosh, a high school student who enjoys
-                building electronics projects, programming, and learning new
-                things.
+                Hi! I'm Ashutosh, a high school student interested in building electronics projects, programming, and
+                robotics.
             </p>
             <p>
-                I'm currently learning web development and this website will
-                improve as I learn HTML, CSS, and JavaScript.
+                I'm currently learning web development and building projects with HTML, CSS, and JavaScript.
             </p>
         </section>
 
+        <hr>
 
-        <section class="projects-section">
+        <section>
             <h2>Projects</h2>
-            <div class="projects-grid">
-                <a href="https://github.com/ashutosh-pola/Dashboard-esp32" target="_blank" class="project-card">
-                    <div class="project-tags">
-                        <span class="tag">ESP32</span>
-                        <span class="tag">C++</span>
-                        <span class="tag">Hardware</span>
-                    </div>
-                    <h3>ESP32 Smart Dashboard</h3>
-                    <p>
-                        A smart dashboard built with an ESP32 and OLED display that shows
-                        useful information such as time, temperature, and data from my
-                        computer.
-                    </p>
-                </a>
 
-                <a href="https://github.com/ashutosh-pola/HackathonProject" target="_blank" class="project-card">
-                    <div class="project-tags">
-                        <span class="tag">Web</span>
-                        <span class="tag">Python</span>
-                        <span class="tag">Security</span>
-                    </div>
-                    <h3>ScamGuard</h3>
-                    <p>
-                        A website that trains older adults in identifying and preventing online scams. Built for a
-                        hackathon
-                    </p>
-                </a>
+            <div class="project-item">
+                <h3><a href="https://github.com/ashutosh-pola/Dashboard-esp32" target="_blank">ESP32 Smart Dashboard
+                        ↗</a></h3>
+                <p>A smart telemetry dashboard built with an ESP32 microcontroller and OLED display showing time,
+                    temperature, and computer data over Wi-Fi.</p>
+                <p class="tech"><strong>Tech:</strong> ESP32, C++, Hardware</p>
+            </div>
 
-                <div class="project-card coming-soon">
-                    <h3>More coming soon...</h3>
-                </div>
+            <div class="project-item">
+                <h3><a href="https://github.com/ashutosh-pola/HackathonProject" target="_blank">ScamGuard ↗</a></h3>
+                <p>A website designed to help older adults learn to identify and prevent online scams. Built for a
+                    hackathon.</p>
+                <p class="tech"><strong>Tech:</strong> Python, HTML/CSS, Web Security</p>
             </div>
         </section>
 
-        <section class="card">
+        <hr>
+
+        <section>
             <h2>Skills</h2>
-            <ul class="skills-list">
-                <li>C</li>
-                <li>Python</li>
+            <ul>
+                <li>C & Python</li>
+                <li>ESP32 & Arduino</li>
                 <li>Streamlit</li>
-                <li>ESP32</li>
-                <li>Arduino</li>
-                <li>HTML</li>
-                <li>CSS</li>
+                <li>HTML & CSS</li>
             </ul>
         </section>
 
+        <hr>
 
-        <section class="card">
+        <section>
             <h2>Goals</h2>
-            <ul class="goals-list">
+            <ul>
                 <li>Learn Full Stack Web Development</li>
                 <li>Finish CS50</li>
-                <li>Learn Python</li>
-                <li>Build More Electronics Projects</li>
+                <li>Master Python Programming</li>
+                <li>Build More Electronics & Robotics Projects</li>
                 <li>Compete in Hackathons</li>
-                <li>Study Robotics and AI</li>
             </ul>
         </section>
 
-        <footer class="card footer">
-            <h2>My GitHub</h2>
-            <p>
-                <a href="https://github.com/Ashutosh-pola" target="_blank" class="github-btn">
-                    github.com/Ashutosh-pola
-                </a>
-            </p>
+        <hr>
+
+        <footer>
+            <h2>GitHub</h2>
+            <p>View my code repositories: <a href="https://github.com/Ashutosh-pola"
+                    target="_blank">github.com/Ashutosh-pola</a></p>
         </footer>
-    </div>
+    </main>
 
 </body>
+
+</html>
