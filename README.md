@@ -7,8 +7,9 @@ Welcome to my personal portfolio website! This site showcases my projects in **e
 
 ## Built With
 
-* HTML5
-* CSS3
+* HTML
+* CSS
+* JavaScript
 
 ## More items will be added in the following weeks. Thank you for reading this!
 

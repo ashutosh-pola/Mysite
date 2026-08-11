@@ -6,21 +6,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ashutosh Pola | Portfolio</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="enderpearl.png">
 </head>
 
 <body>
 
     <main class="wrapper">
-        <header>
-            <h1>Ashutosh Pola <img src="enderpearl.png" alt="Ender Pearl" class="ender-pearl"></h1>
-            <p class="subtitle">High School Student • Electronics • Programming • Robotics</p>
-        </header>
+        <section class="scroll-section reveal" id="hero">
+            <header>
+                <h1>Ashutosh Pola <img src="enderpearl.png" alt="Ender Pearl" class="ender-pearl"></h1>
+                <p class="subtitle">High School Student • Electronics • Programming • Robotics</p>
+            </header>
 
-        <hr>
+            <div class="btn-group">
+                <a href="#projects" class="btn">Explore Projects</a>
+                <a href="#about" class="btn btn-secondary">About Me</a>
+                <a href="https://github.com/Ashutosh-pola" target="_blank" class="btn btn-secondary">GitHub Profile</a>
+            </div>
+        </section>
 
-        <section>
+        <section class="scroll-section reveal" id="about">
             <h2>About Me</h2>
-            <p>
+            <p style="margin-bottom: 16px;">
                 Hi! I'm Ashutosh, a high school student interested in building electronics projects, programming, and
                 robotics.
             </p>
@@ -29,32 +36,30 @@
             </p>
         </section>
 
-        <hr>
-
-        <section>
+        <section class="scroll-section reveal" id="projects">
             <h2>Projects</h2>
 
-            <div class="project-item">
-                <h3><a href="https://github.com/ashutosh-pola/Dashboard-esp32" target="_blank">ESP32 Smart Dashboard
-                        ↗</a></h3>
-                <p>A smart telemetry dashboard built with an ESP32 microcontroller and OLED display showing time,
-                    temperature, and computer data over Wi-Fi.</p>
-                <p class="tech"><strong>Tech:</strong> ESP32, C++, Hardware</p>
-            </div>
+            <div class="projects-container">
+                <div class="project-item">
+                    <h3><a href="https://github.com/ashutosh-pola/Dashboard-esp32" target="_blank">ESP32 Smart
+                            Dashboard</a></h3>
+                    <p>A smart telemetry dashboard built with an ESP32 microcontroller and OLED display showing time,
+                        temperature, and computer data over Wi-Fi.</p>
+                    <p class="tech"><strong>Tech:</strong> ESP32, C++, Hardware</p>
+                </div>
 
-            <div class="project-item">
-                <h3><a href="https://github.com/ashutosh-pola/HackathonProject" target="_blank">ScamGuard ↗</a></h3>
-                <p>A website designed to help older adults learn to identify and prevent online scams. Built for a
-                    hackathon.</p>
-                <p class="tech"><strong>Tech:</strong> Python, HTML/CSS, Web Security</p>
+                <div class="project-item">
+                    <h3><a href="https://github.com/ashutosh-pola/HackathonProject" target="_blank">ScamGuard</a></h3>
+                    <p>A website designed to help older adults learn to identify and prevent online scams. Built for a
+                        hackathon.</p>
+                    <p class="tech"><strong>Tech:</strong> Python, HTML/CSS, Web Security</p>
+                </div>
             </div>
         </section>
 
-        <hr>
-
-        <section>
+        <section class="scroll-section reveal" id="skills">
             <h2>Skills</h2>
-            <ul>
+            <ul class="skills-list">
                 <li>C & Python</li>
                 <li>ESP32 & Arduino</li>
                 <li>Streamlit</li>
@@ -62,11 +67,9 @@
             </ul>
         </section>
 
-        <hr>
-
-        <section>
+        <section class="scroll-section reveal" id="goals">
             <h2>Goals</h2>
-            <ul>
+            <ul class="goals-list">
                 <li>Learn Full Stack Web Development</li>
                 <li>Finish CS50</li>
                 <li>Master Python Programming</li>
@@ -75,15 +78,107 @@
             </ul>
         </section>
 
-        <hr>
+        <section class="scroll-section reveal" id="connect">
+            <footer>
+                <h2>GitHub & Connect</h2>
+                <p>View my code repositories: <a href="https://github.com/Ashutosh-pola"
+                        target="_blank">github.com/Ashutosh-pola</a></p>
+                <p style="margin-top: 8px;">Check out my Hack Club Stardance projects: <a
+                        href="https://stardance.hackclub.com/@AshutoshPola/projects"
+                        target="_blank">stardance.hackclub.com/@AshutoshPola</a></p>
 
-        <footer>
-            <h2>GitHub</h2>
-            <p>View my code repositories: <a href="https://github.com/Ashutosh-pola"
-                    target="_blank">github.com/Ashutosh-pola</a></p>
-        </footer>
+                <div class="btn-group" style="margin-top: 24px;">
+                    <a href="#hero" class="btn">Back to Top</a>
+                </div>
+            </footer>
+        </section>
     </main>
 
+    <aside id="portal-dock" aria-label="Dimensional Portals Navigation">
+        <div class="portal-list">
+            <div class="portal-card" data-target="#about" data-name="About Me">
+                <div class="portal-ring">
+                    <canvas class="portal-dock-canvas" width="80" height="80"></canvas>
+                    <svg class="portal-ring-svg" viewBox="0 0 100 100">
+                        <circle cx="50" cy="50" r="45" fill="none" stroke="#00ff55" stroke-width="4" opacity="0.8" />
+                        <path d="M50,10 Q70,50 50,90" fill="none" stroke="#76ff03" stroke-width="2" />
+                    </svg>
+                </div>
+                <div class="portal-info">
+                    <span class="dim-title">About Me</span>
+                </div>
+            </div>
+
+            <div class="portal-card" data-target="#projects" data-name="Projects">
+                <div class="portal-ring">
+                    <canvas class="portal-dock-canvas" width="80" height="80"></canvas>
+                    <svg class="portal-ring-svg" viewBox="0 0 100 100">
+                        <circle cx="50" cy="50" r="45" fill="none" stroke="#00e676" stroke-width="4" opacity="0.8" />
+                        <path d="M10,50 Q50,70 90,50" fill="none" stroke="#ccff00" stroke-width="2" />
+                    </svg>
+                </div>
+                <div class="portal-info">
+                    <span class="dim-title">Projects</span>
+                </div>
+            </div>
+
+            <div class="portal-card" data-target="#skills" data-name="Skills">
+                <div class="portal-ring">
+                    <canvas class="portal-dock-canvas" width="80" height="80"></canvas>
+                    <svg class="portal-ring-svg" viewBox="0 0 100 100">
+                        <circle cx="50" cy="50" r="45" fill="none" stroke="#76ff03" stroke-width="4" opacity="0.8" />
+                        <path d="M20,20 L80,80" fill="none" stroke="#00ff55" stroke-width="2" />
+                    </svg>
+                </div>
+                <div class="portal-info">
+                    <span class="dim-title">Skills</span>
+                </div>
+            </div>
+
+            <div class="portal-card" data-target="#goals" data-name="Goals">
+                <div class="portal-ring">
+                    <canvas class="portal-dock-canvas" width="80" height="80"></canvas>
+                    <svg class="portal-ring-svg" viewBox="0 0 100 100">
+                        <circle cx="50" cy="50" r="45" fill="none" stroke="#adff2f" stroke-width="4" opacity="0.8" />
+                        <circle cx="50" cy="50" r="25" fill="none" stroke="#00ff55" stroke-width="2" />
+                    </svg>
+                </div>
+                <div class="portal-info">
+                    <span class="dim-title">Goals & Connect</span>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <div id="floating-pickle" title="Click me! I'm Pickle Rick!">
+        <div class="pickle-bubble" id="pickle-bubble">I'm Pickle Riiiiick!</div>
+        <svg viewBox="0 0 100 160" class="pickle-svg">
+            <path d="M 35,25 C 30,50 25,100 35,135 C 45,155 65,155 70,135 C 80,100 75,50 70,25 C 65,5 40,5 35,25 Z"
+                fill="#388e3c" stroke="#1d1c1c" stroke-width="3" />
+            <circle cx="42" cy="35" r="3" fill="#1b5e20" />
+            <circle cx="62" cy="45" r="3.5" fill="#1b5e20" />
+            <circle cx="38" cy="75" r="3" fill="#1b5e20" />
+            <circle cx="65" cy="95" r="4" fill="#1b5e20" />
+            <circle cx="44" cy="120" r="3.5" fill="#1b5e20" />
+            <circle cx="60" cy="130" r="2.5" fill="#1b5e20" />
+            <path d="M 40,30 C 36,60 34,100 40,130" stroke="#4caf50" stroke-width="3" fill="none" opacity="0.6" />
+            <path d="M 36,45 Q 52,40 68,45" fill="none" stroke="#00bfff" stroke-width="4" stroke-linecap="round" />
+            <circle cx="43" cy="54" r="7" fill="#ffffff" stroke="#1d1c1c" stroke-width="2" />
+            <circle cx="43" cy="54" r="2" fill="#1d1c1c" />
+            <circle cx="61" cy="54" r="7" fill="#ffffff" stroke="#1d1c1c" stroke-width="2" />
+            <circle cx="61" cy="54" r="2" fill="#1d1c1c" />
+            <path d="M 37,63 Q 43,66 49,63" fill="none" stroke="#255d28" stroke-width="1.5" />
+            <path d="M 55,63 Q 61,66 67,63" fill="none" stroke="#255d28" stroke-width="1.5" />
+            <path d="M 40,74 Q 52,84 64,74 Z" fill="#1d1c1c" />
+            <path d="M 44,75 L 44,79 L 48,79 L 48,75 L 56,75 L 56,79 L 60,79 L 60,75" stroke="#ffffff"
+                stroke-width="1.5" fill="#ffffff" />
+            <path d="M 46,80 C 46,90 50,92 50,82 Z" fill="#00ff55" stroke="#058c14" stroke-width="1" />
+        </svg>
+    </div>
+
+    <div id="teleport-overlay" class="teleport-inactive"></div>
+
+    <script src="script.js"></script>
 </body>
 
 </html>
